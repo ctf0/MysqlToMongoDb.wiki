@@ -1,5 +1,5 @@
 **1-** `mongo:migrate <MysqlDb> --keep_id`
->  - drop the db on mongo if exist b4 to avoid issues
+>  - drop the db on mongo if already exist, to avoid issues
 >  - clone tables one by one from mysql to mongodb
 >  - choose to remove the `id` column or not.
 
